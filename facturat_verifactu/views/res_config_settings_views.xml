@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_facturat" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.facturat</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="facturaT+ (VERI*FACTU)" name="facturat_setting_container" groups="base.group_system">
+                    <setting id="facturat_connection" string="facturaT+ connection" company_dependent="1"
+                             help="Customer invoices and credit notes are registered in facturaT+, the SEREDON cloud service, which sends them to the AEAT.">
+                        <div class="content-group">
+                            <div class="mt-2">
+                                <label for="facturat_url" class="o_light_label"/>
+                                <field name="facturat_url" class="w-100" placeholder="https://facturat.seredon.com"/>
+                            </div>
+                            <div class="mt-2">
+                                <label for="facturat_api_key" class="o_light_label"/>
+                                <field name="facturat_api_key" class="w-100" password="True" placeholder="ftk_..."/>
+                            </div>
+                            <div class="text-muted mt-1">
+                                Create the key in facturaT+ &gt; My account &gt; API. It is shown only once there.
+                            </div>
+                            <button name="action_facturat_test_connection" type="object" string="Test connection"
+                                    class="btn-link mt-2" icon="fa-plug"/>
+                        </div>
+                    </setting>
+                    <setting id="facturat_auto_send" company_dependent="1"
+                             help="If disabled, use the 'Send to facturaT+' button on each invoice.">
+                        <field name="facturat_auto_send"/>
+                    </setting>
+                    <setting id="facturat_refund_type" string="Corrective invoices" company_dependent="1"
+                             help="VERI*FACTU type for credit notes. Credit notes of simplified invoices are always R5.">
+                        <field name="facturat_refund_type"/>
+                    </setting>
+                    <setting id="facturat_conflicts" string="Other AEAT modules" company_dependent="1" invisible="not facturat_conflicts"
+                             help="These installed modules can also register invoices with the AEAT. facturaT+ does not send for this company until you confirm that they do not handle it.">
+                        <field name="facturat_conflicts" readonly="1"/>
+                        <div class="mt-2">
+                            <field name="facturat_conflict_ack"/>
+                            <label for="facturat_conflict_ack" class="o_light_label"/>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

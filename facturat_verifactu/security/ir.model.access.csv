@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_facturat_log_invoice,facturat.log invoicing,model_facturat_log,account.group_account_invoice,1,0,0,0
+access_facturat_log_readonly,facturat.log auditor,model_facturat_log,account.group_account_readonly,1,0,0,0
+access_facturat_log_system,facturat.log system,model_facturat_log,base.group_system,1,1,1,1
+access_facturat_cancel_wizard,facturat.cancel.wizard,model_facturat_cancel_wizard,account.group_account_manager,1,1,1,0

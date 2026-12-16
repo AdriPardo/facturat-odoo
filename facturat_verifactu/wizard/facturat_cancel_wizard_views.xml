@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="facturat_cancel_wizard_form" model="ir.ui.view">
+        <field name="name">facturat.cancel.wizard.form</field>
+        <field name="model">facturat.cancel.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Cancel VERI*FACTU record">
+                <field name="move_id" invisible="1"/>
+                <field name="company_id" invisible="1"/>
+                <div class="alert alert-warning" role="alert">
+                    <p>A cancellation record tells the AEAT that this invoice should not exist. Use it only if it was issued by mistake and the sale or service never happened.</p>
+                    <p class="mb-0">If the amount, the customer or any other data is wrong, issue a credit note instead.</p>
+                </div>
+                <group>
+                    <field name="confirm"/>
+                </group>
+                <footer>
+                    <button name="action_confirm" type="object" string="Send cancellation" class="btn-primary" invisible="not confirm"/>
+                    <button special="cancel" string="Discard" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

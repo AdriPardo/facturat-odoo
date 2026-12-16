@@ -1,0 +1,1029 @@
+# Spanish translation of facturat_verifactu.
+# This file contains the translation of the following modules:
+# 	* facturat_verifactu
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20260908\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "%s is a credit note: its VERI*FACTU type must be R1 to R5."
+msgstr "%s es una rectificativa: su tipo VERI*FACTU debe ser de R1 a R5."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "%s is an invoice: its VERI*FACTU type cannot be a corrective type."
+msgstr "%s es una factura: su tipo VERI*FACTU no puede ser de rectificativa."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid ""
+"%s is registered in facturaT+ and cannot go back to draft. Issue a credit "
+"note, or cancel its VERI*FACTU record first if it was issued by mistake."
+msgstr "%s está registrada en facturaT+ y no puede volver a borrador. Emite una factura rectificativa o, si se emitió por error, anula antes su registro VERI*FACTU."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "%s lines"
+msgstr "%s líneas"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__02
+msgid "02 - EU VAT number (NIF-IVA)"
+msgstr "02 - NIF-IVA"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__03
+msgid "03 - Passport"
+msgstr "03 - Pasaporte"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__04
+msgid "04 - Official ID document of the country"
+msgstr "04 - Documento oficial de identificación del país"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__05
+msgid "05 - Residence certificate"
+msgstr "05 - Certificado de residencia"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__06
+msgid "06 - Other supporting document"
+msgstr "06 - Otro documento probatorio"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_partner__facturat_id_type__07
+msgid "07 - Not registered"
+msgstr "07 - No censado"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "<span class=\"text-muted me-1\">facturaT+</span>"
+msgstr "<span class=\"text-muted me-1\">facturaT+</span>"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.report_invoice_document_facturat
+msgid "<strong>QR tributario:</strong>"
+msgstr "<strong>QR tributario:</strong>"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.facturat_cancel_wizard_form
+msgid ""
+"A cancellation record tells the AEAT that this invoice should not exist. Use"
+" it only if it was issued by mistake and the sale or service never happened."
+msgstr "Un registro de anulación comunica a la AEAT que esta factura no debería existir. Úsalo solo si se emitió por error y la venta o el servicio nunca se produjo."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_csv
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_csv
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_csv
+msgid "AEAT CSV"
+msgstr "CSV de la AEAT"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_aeat_mode
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_aeat_mode
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_aeat_mode
+msgid "AEAT mode"
+msgstr "Modo AEAT"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_config_settings.py:0
+#, python-format
+msgid "AEAT mode: %s."
+msgstr "Modo AEAT: %s."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_aeat_mode__sandbox
+msgid "AEAT test environment"
+msgstr "Entorno de pruebas de la AEAT"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_state__accepted
+msgid "Accepted"
+msgstr "Aceptada"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "Add the facturaT+ API key for %s in Settings > Invoicing."
+msgstr "Añade la clave de API de facturaT+ de %s en Ajustes > Contabilidad."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid ""
+"Another AEAT module is installed (%s). Confirm in Settings that it does not "
+"handle %s before sending to facturaT+."
+msgstr "Hay otro módulo de la AEAT instalado (%s). Confirma en Ajustes que no se usa para %s antes de enviar a facturaT+."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_company__facturat_conflict_ack
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_conflict_ack
+msgid "Another AEAT module is installed but does not handle this company"
+msgstr "Hay otro módulo de la AEAT instalado, pero no se usa para esta empresa"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "Automatic"
+msgstr "Automático"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.facturat_cancel_wizard_form
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "Cancel VERI*FACTU record"
+msgstr "Anular registro VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__operation__cancel
+msgid "Cancellation"
+msgstr "Anulación"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_state__cancelled
+msgid "Cancelled"
+msgstr "Anulada"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__company_id
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/wizard/facturat_cancel_wizard.py:0
+#, python-format
+msgid "Confirm that the invoice was issued by mistake."
+msgstr "Confirma que la factura se emitió por error."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_config_settings.py:0
+#, python-format
+msgid "Connected to account %(name)s (%(nif)s)."
+msgstr "Conectado a la cuenta %(name)s (%(nif)s)."
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "Corrective invoices"
+msgstr "Facturas rectificativas"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "Could not reach facturaT+ (%s)."
+msgstr "No se pudo conectar con facturaT+ (%s)."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid ""
+"Create the key in facturaT+ &gt; My account &gt; API. It is shown only once "
+"there."
+msgstr "Crea la clave en facturaT+ &gt; Mi cuenta &gt; API. Allí solo se muestra una vez."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__create_uid
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__create_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid ""
+"Credit note %s is not linked to the invoice it corrects. Create it with "
+"'Credit note' from that invoice."
+msgstr "La rectificativa %s no está vinculada a la factura que corrige. Créala con «Factura rectificativa» desde esa factura."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid ""
+"Customer invoices and credit notes are registered in facturaT+, the SEREDON "
+"cloud service, which sends them to the AEAT."
+msgstr "Las facturas y rectificativas de cliente se registran en facturaT+, el servicio en la nube de SEREDON, que las envía a la AEAT."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Date"
+msgstr "Fecha"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_company__facturat_refund_type
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_refund_type
+msgid "Default corrective invoice type"
+msgstr "Tipo de rectificativa por defecto"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.facturat_cancel_wizard_form
+msgid "Discard"
+msgstr "Descartar"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__display_name
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e1
+msgid "E1 - Exempt (art. 20 LIVA)"
+msgstr "E1 - Exenta (art. 20 LIVA)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e2
+msgid "E2 - Exempt (art. 21 LIVA, exports)"
+msgstr "E2 - Exenta (art. 21 LIVA, exportaciones)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e3
+msgid "E3 - Exempt (art. 22 LIVA)"
+msgstr "E3 - Exenta (art. 22 LIVA)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e4
+msgid "E4 - Exempt (arts. 23 and 24 LIVA)"
+msgstr "E4 - Exenta (arts. 23 y 24 LIVA)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e5
+msgid "E5 - Exempt (art. 25 LIVA, intra-EU)"
+msgstr "E5 - Exenta (art. 25 LIVA, intracomunitarias)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__e6
+msgid "E6 - Exempt (other)"
+msgstr "E6 - Exenta (otros)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_tax__facturat_surcharge
+msgid "Equivalence surcharge (recargo)"
+msgstr "Recargo de equivalencia"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_state__error
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__result__error
+msgid "Error"
+msgstr "Error"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__f1
+msgid "F1 - Invoice"
+msgstr "F1 - Factura"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__f2
+msgid "F2 - Simplified invoice"
+msgstr "F2 - Factura simplificada"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__f3
+msgid "F3 - Invoice replacing simplified invoices"
+msgstr "F3 - Factura en sustitución de simplificadas"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_res_partner__facturat_id_type
+#: model:ir.model.fields,help:facturat_verifactu.field_res_users__facturat_id_type
+msgid ""
+"For customers outside Spain. Empty: 02 if the country is in the EU, 06 "
+"otherwise."
+msgstr "Para clientes de fuera de España. Vacío: 02 si el país es de la UE y 06 si no lo es."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_res_company__facturat_api_key
+#: model:ir.model.fields,help:facturat_verifactu.field_res_config_settings__facturat_api_key
+msgid ""
+"Generated in facturaT+ > My account > API. It is shown only once there."
+msgstr "Se genera en facturaT+ > Mi cuenta > API. Allí solo se muestra una vez."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__http_status
+msgid "HTTP status"
+msgstr "Código HTTP"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_account_tax__facturat_treatment
+msgid "How facturaT+ declares the invoice lines that carry this tax."
+msgstr "Cómo declara facturaT+ las líneas de factura que llevan este impuesto."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__id
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__id
+msgid "ID"
+msgstr "ID"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "If disabled, use the 'Send to facturaT+' button on each invoice."
+msgstr "Si lo desactivas, usa el botón «Enviar a facturaT+» en cada factura."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.facturat_cancel_wizard_form
+msgid ""
+"If the amount, the customer or any other data is wrong, issue a credit note "
+"instead."
+msgstr "Si lo que está mal es el importe, el cliente u otro dato, emite una factura rectificativa."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__move_id
+msgid "Invoice"
+msgstr "Factura"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Invoice %s"
+msgstr "Factura %s"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_account_move
+msgid "Journal Entry"
+msgstr "Asiento contable"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__write_uid
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__write_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_account_bank_statement_line__facturat_type
+#: model:ir.model.fields,help:facturat_verifactu.field_account_move__facturat_type
+#: model:ir.model.fields,help:facturat_verifactu.field_account_payment__facturat_type
+msgid ""
+"Leave empty to let the module choose: F1 or F2 depending on the customer's "
+"VAT number, and for credit notes the company default (R5 for simplified "
+"invoices)."
+msgstr "Déjalo vacío para que lo elija el módulo: F1 o F2 según tenga o no NIF el cliente y, en las rectificativas, el tipo por defecto de la empresa (R5 si rectifican una simplificada)."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Line '%s' has more than one VAT tax; facturaT+ needs one per line."
+msgstr "La línea «%s» tiene más de un IVA; facturaT+ necesita uno por línea."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__message
+#, python-format
+msgid "Message"
+msgstr "Mensaje"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "Missing facturaT+ API key."
+msgstr "Falta la clave de API de facturaT+."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__move_id
+msgid "Move"
+msgstr "Asiento"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__n1
+msgid "N1 - Not subject (arts. 7, 14 and others)"
+msgstr "N1 - No sujeta (arts. 7, 14 y otros)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__n2
+msgid "N2 - Not subject (place of supply rules)"
+msgstr "N2 - No sujeta por reglas de localización"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_next_try
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_next_try
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_next_try
+msgid "Next facturaT+ attempt"
+msgstr "Próximo intento en facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__result__ok
+msgid "OK"
+msgstr "Correcto"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid ""
+"Odoo's own Veri*Factu is enabled for %s. Disable it or facturaT+ would "
+"register the same invoices a second time."
+msgstr "El Veri*Factu propio de Odoo está activado para %s. Desactívalo o facturaT+ registraría las mismas facturas por segunda vez."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Only confirmed invoices can be sent to facturaT+."
+msgstr "Solo se pueden enviar a facturaT+ facturas validadas."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Only customer invoices and credit notes go to facturaT+."
+msgstr "A facturaT+ solo van facturas y rectificativas de cliente."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__operation
+#, python-format
+msgid "Operation"
+msgstr "Operación"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "Other AEAT modules"
+msgstr "Otros módulos de la AEAT"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_conflicts
+msgid "Other AEAT modules installed"
+msgstr "Otros módulos de la AEAT instalados"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_state__pending
+msgid "Pending"
+msgstr "Pendiente"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_account_bank_statement_line__facturat_state
+#: model:ir.model.fields,help:facturat_verifactu.field_account_move__facturat_state
+#: model:ir.model.fields,help:facturat_verifactu.field_account_payment__facturat_state
+msgid ""
+"Pending: waiting to be sent to facturaT+. Registered: facturaT+ has the "
+"VERI*FACTU record, fingerprint and QR; the AEAT answer is pending (in test "
+"mode nothing is sent to the AEAT). Accepted: the AEAT accepted it (or "
+"facturaT+ simulated the submission in test mode). Error: needs attention. "
+"Cancelled: cancellation record sent."
+msgstr "Pendiente: a la espera de enviarse a facturaT+. Registrada: facturaT+ tiene el registro VERI*FACTU, la huella y el QR; falta la respuesta de la AEAT (en modo de pruebas no se envía nada a la AEAT). Aceptada: la AEAT la aceptó (o facturaT+ simuló el envío en modo de pruebas). Error: necesita revisión. Anulada: se envió el registro de anulación."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_aeat_mode__production
+msgid "Production"
+msgstr "Producción"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.report_invoice_document_facturat
+msgid "QR tributario VERI*FACTU"
+msgstr "QR tributario VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_company__facturat_refund_type__r1
+msgid "R1 - Art. 80.1, 80.2 and 80.6 LIVA / legal error"
+msgstr "R1 - Art. 80.1, 80.2 y 80.6 LIVA / error fundado en derecho"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__r1
+msgid "R1 - Corrective: art. 80.1, 80.2, 80.6 LIVA"
+msgstr "R1 - Rectificativa: art. 80.1, 80.2 y 80.6 LIVA"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_company__facturat_refund_type__r2
+msgid "R2 - Art. 80.3 LIVA (insolvency)"
+msgstr "R2 - Art. 80.3 LIVA (concurso)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__r2
+msgid "R2 - Corrective: art. 80.3 LIVA"
+msgstr "R2 - Rectificativa: art. 80.3 LIVA"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_company__facturat_refund_type__r3
+msgid "R3 - Art. 80.4 LIVA (bad debts)"
+msgstr "R3 - Art. 80.4 LIVA (créditos incobrables)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__r3
+msgid "R3 - Corrective: art. 80.4 LIVA"
+msgstr "R3 - Rectificativa: art. 80.4 LIVA"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__r4
+msgid "R4 - Corrective: other causes"
+msgstr "R4 - Rectificativa: resto de causas"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__res_company__facturat_refund_type__r4
+msgid "R4 - Other causes"
+msgstr "R4 - Resto de causas"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_type__r5
+msgid "R5 - Corrective of simplified invoices"
+msgstr "R5 - Rectificativa de simplificadas"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "Refresh status"
+msgstr "Actualizar estado"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_state__sent
+msgid "Registered"
+msgstr "Registrada"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "Registered in facturaT+ (ID %(id)s). %(msg)s"
+msgstr "Registrada en facturaT+ (ID %(id)s). %(msg)s"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_log__result
+#, python-format
+msgid "Result"
+msgstr "Resultado"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "Retry facturaT+"
+msgstr "Reintentar facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__s1
+msgid "S1 - Subject and not exempt"
+msgstr "S1 - Sujeta y no exenta"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_tax__facturat_treatment__s2
+msgid "S2 - Subject, reverse charge"
+msgstr "S2 - Sujeta, inversión del sujeto pasivo"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__operation__send
+msgid "Send"
+msgstr "Envío"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.facturat_cancel_wizard_form
+msgid "Send cancellation"
+msgstr "Enviar anulación"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "Send to facturaT+"
+msgstr "Enviar a facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_company__facturat_auto_send
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_auto_send
+msgid "Send to facturaT+ when an invoice is confirmed"
+msgstr "Enviar a facturaT+ al validar la factura"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_sent_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_sent_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_sent_date
+msgid "Sent to facturaT+ on"
+msgstr "Enviada a facturaT+ el"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__operation__status
+msgid "Status"
+msgstr "Estado"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_account_tax
+msgid "Tax"
+msgstr "Impuesto"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__account_move__facturat_aeat_mode__dry_run
+msgid "Test (not sent to the AEAT)"
+msgstr "Pruebas (no se envía a la AEAT)"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "Test connection"
+msgstr "Probar conexión"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_config_settings.py:0
+#, python-format
+msgid ""
+"Test mode: invoices are registered in facturaT+ but not sent to the AEAT."
+msgstr "Modo de pruebas: las facturas se registran en facturaT+ pero no se envían a la AEAT."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "The AEAT did not accept this invoice through facturaT+."
+msgstr "La AEAT no aceptó esta factura enviada por facturaT+."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "The facturaT+ URL must use HTTPS."
+msgstr "La URL de facturaT+ debe usar HTTPS."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "The invoice has no lines to declare."
+msgstr "La factura no tiene líneas que declarar."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_facturat_cancel_wizard__confirm
+msgid "The invoice was issued by mistake and the operation never took place"
+msgstr "La factura se emitió por error y la operación nunca se produjo"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/wizard/facturat_cancel_wizard.py:0
+#, python-format
+msgid "There is nothing to cancel in facturaT+ for this invoice."
+msgstr "Esta factura no tiene nada que anular en facturaT+."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid ""
+"These installed modules can also register invoices with the AEAT. facturaT+ "
+"does not send for this company until you confirm that they do not handle it."
+msgstr "Estos módulos instalados también pueden registrar facturas en la AEAT. facturaT+ no envía las de esta empresa hasta que confirmes que no se usan para ella."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/wizard/facturat_cancel_wizard.py:0
+#, python-format
+msgid "This invoice is not registered in facturaT+."
+msgstr "Esta factura no está registrada en facturaT+."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_account_tax__facturat_surcharge
+msgid ""
+"Tick for recargo de equivalencia taxes. Taxes whose name contains 'recargo' "
+"or 'RE' are detected automatically."
+msgstr "Márcalo en los impuestos de recargo de equivalencia. Los que llevan «recargo» o «RE» en el nombre se detectan solos."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_res_company__facturat_conflict_ack
+#: model:ir.model.fields,help:facturat_verifactu.field_res_config_settings__facturat_conflict_ack
+msgid ""
+"Tick only if the other VERI*FACTU, SII or TicketBAI module installed in this"
+" database is not used for this company. Otherwise the same invoice could be "
+"registered twice."
+msgstr "Márcalo solo si el otro módulo de VERI*FACTU, SII o TicketBAI instalado en esta base de datos no se usa para esta empresa. Si no, la misma factura podría registrarse dos veces."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_applies
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_applies
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_applies
+msgid "Uses facturaT+"
+msgstr "Usa facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_partner__facturat_id_type
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_users__facturat_id_type
+msgid "VERI*FACTU ID type"
+msgstr "Tipo de identificación VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_qr_image
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_qr_image
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_qr_image
+msgid "VERI*FACTU QR"
+msgstr "QR VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_qr_url
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_qr_url
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_qr_url
+msgid "VERI*FACTU QR URL"
+msgstr "URL del QR VERI*FACTU"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/wizard/facturat_cancel_wizard.py:0
+#, python-format
+msgid ""
+"VERI*FACTU cancellation record sent through facturaT+ (record %s). You can "
+"now reset the invoice to draft or cancel it."
+msgstr "Registro de anulación VERI*FACTU enviado por facturaT+ (registro %s). Ya puedes pasar la factura a borrador o cancelarla."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_hash
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_hash
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_hash
+msgid "VERI*FACTU fingerprint"
+msgstr "Huella VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_legend
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_legend
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_legend
+msgid "VERI*FACTU legend"
+msgstr "Leyenda VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_tax__facturat_treatment
+msgid "VERI*FACTU treatment"
+msgstr "Tratamiento VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_type
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_type
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_type
+msgid "VERI*FACTU type"
+msgstr "Tipo VERI*FACTU"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid ""
+"VERI*FACTU type for credit notes. Credit notes of simplified invoices are "
+"always R5."
+msgstr "Tipo VERI*FACTU de las rectificativas. Las de facturas simplificadas son siempre R5."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,help:facturat_verifactu.field_res_company__facturat_refund_type
+#: model:ir.model.fields,help:facturat_verifactu.field_res_config_settings__facturat_refund_type
+msgid ""
+"VERI*FACTU type used for credit notes of full invoices. Credit notes of "
+"simplified invoices are always R5."
+msgstr "Tipo VERI*FACTU de las rectificativas de facturas completas. Las de facturas simplificadas son siempre R5."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_config_settings.py:0
+#, python-format
+msgid ""
+"Warning: this company's VAT (%(vat)s) is not the one in facturaT+ "
+"(%(nifs)s)."
+msgstr "Atención: el NIF de esta empresa (%(vat)s) no es el de facturaT+ (%(nifs)s)."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields.selection,name:facturat_verifactu.selection__facturat_log__result__retry
+msgid "Will retry"
+msgstr "Se reintentará"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid "facturaT+"
+msgstr "facturaT+"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "facturaT+ (VERI*FACTU)"
+msgstr "facturaT+ (VERI*FACTU)"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_company__facturat_api_key
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_api_key
+msgid "facturaT+ API key"
+msgstr "Clave de API de facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_remote_id
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_remote_id
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_remote_id
+msgid "facturaT+ ID"
+msgstr "ID en facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_company__facturat_url
+#: model:ir.model.fields,field_description:facturat_verifactu.field_res_config_settings__facturat_url
+msgid "facturaT+ URL"
+msgstr "URL de facturaT+"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ answered HTTP %s."
+msgstr "facturaT+ respondió HTTP %s."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ asks to slow down: %s"
+msgstr "facturaT+ pide bajar el ritmo: %s"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_attempts
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_attempts
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_attempts
+msgid "facturaT+ attempts"
+msgstr "Intentos en facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_facturat_log
+msgid "facturaT+ call log"
+msgstr "Registro de llamadas a facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model,name:facturat_verifactu.model_facturat_cancel_wizard
+msgid "facturaT+ cancellation"
+msgstr "Anulación en facturaT+"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_config_settings.py:0
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+#, python-format
+msgid "facturaT+ connection"
+msgstr "Conexión con facturaT+"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "facturaT+ could not be reached; it will retry automatically. %s"
+msgstr "No se pudo conectar con facturaT+; se reintentará solo. %s"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/wizard/facturat_cancel_wizard.py:0
+#, python-format
+msgid "facturaT+ could not cancel the record: %s"
+msgstr "facturaT+ no pudo anular el registro: %s"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_account_invoice_filter_facturat
+msgid "facturaT+ errors"
+msgstr "Errores de facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_log_html
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_log_html
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_log_html
+msgid "facturaT+ history"
+msgstr "Historial de facturaT+"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_move_form_facturat
+msgid ""
+"facturaT+ is in test mode for this company: the invoice has its VERI*FACTU "
+"record and QR, but it is not sent to the AEAT."
+msgstr "facturaT+ está en modo de pruebas para esta empresa: la factura tiene su registro VERI*FACTU y su QR, pero no se envía a la AEAT."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ is not available right now (HTTP %s)."
+msgstr "facturaT+ no está disponible ahora mismo (HTTP %s)."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ is not configured for %s: add the API key in Settings."
+msgstr "facturaT+ no está configurado para %s: añade la clave de API en Ajustes."
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_last_error
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_last_error
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_last_error
+msgid "facturaT+ last error"
+msgstr "Último error de facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_log_ids
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_log_ids
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_log_ids
+msgid "facturaT+ log"
+msgstr "Registro de facturaT+"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ only accepts companies that keep their books in EUR."
+msgstr "facturaT+ solo admite empresas que llevan la contabilidad en euros."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.view_account_invoice_filter_facturat
+msgid "facturaT+ pending"
+msgstr "Pendientes en facturaT+"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid "facturaT+ refused the request: %s"
+msgstr "facturaT+ rechazó la petición: %s"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/res_company.py:0
+#, python-format
+msgid ""
+"facturaT+ rejected the API key (wrong, revoked or from another account)."
+msgstr "facturaT+ rechazó la clave de API (incorrecta, revocada o de otra cuenta)."
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "facturaT+ rejected the invoice: %s"
+msgstr "facturaT+ rechazó la factura: %s"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_state
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_state
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_state
+msgid "facturaT+ status"
+msgstr "Estado en facturaT+"
+
+#. module: facturat_verifactu
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_bank_statement_line__facturat_checked_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_move__facturat_checked_date
+#: model:ir.model.fields,field_description:facturat_verifactu.field_account_payment__facturat_checked_date
+msgid "facturaT+ status checked on"
+msgstr "Estado consultado el"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "facturaT+: gave up after %(n)s attempts. Last error: %(err)s"
+msgstr "facturaT+: se deja de intentar tras %(n)s intentos. Último error: %(err)s"
+
+#. module: facturat_verifactu
+#: model:ir.actions.server,name:facturat_verifactu.ir_cron_facturat_process_ir_actions_server
+msgid "facturaT+: send pending invoices and refresh their status"
+msgstr "facturaT+: enviar facturas pendientes y actualizar su estado"
+
+#. module: facturat_verifactu
+#. odoo-python
+#: code:addons/facturat_verifactu/models/account_move.py:0
+#, python-format
+msgid "facturaT+: the invoice was not sent. %s"
+msgstr "facturaT+: la factura no se envió. %s"
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "ftk_..."
+msgstr "ftk_..."
+
+#. module: facturat_verifactu
+#: model_terms:ir.ui.view,arch_db:facturat_verifactu.res_config_settings_view_form_facturat
+msgid "https://facturat.seredon.com"
+msgstr "https://facturat.seredon.com"

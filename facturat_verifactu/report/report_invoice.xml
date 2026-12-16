@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Orden HAC/1177/2024, arts. 20 y 21: QR entre 30x30 y 40x40 mm, corrección M,
+         y la frase VERI*FACTU visible con un tamaño similar al resto de la factura.
+         Bloques apilados: el motor PDF de Odoo (wkhtmltopdf) no admite flexbox. -->
+    <template id="report_invoice_document_facturat" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@id='qrcode']" position="after">
+            <div id="facturat_verifactu" class="mt-3 avoid-page-break-inside"
+                 t-if="o.facturat_qr_url and o.facturat_state != 'cancelled'">
+                <strong>QR tributario:</strong>
+                <img style="display: block; width: 32mm; height: 32mm; margin: 2mm 0;"
+                     t-att-src="'/report/barcode/?barcode_type=QR&amp;value=%s&amp;barLevel=M&amp;width=180&amp;height=180' % quote_plus(o.facturat_qr_url)"
+                     alt="QR tributario VERI*FACTU"/>
+                <strong t-out="o.facturat_legend or 'VERI*FACTU'"/>
+            </div>
+        </xpath>
+    </template>
+</odoo>
