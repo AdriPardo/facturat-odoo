@@ -1,66 +1,64 @@
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-<meta charset="utf-8"/>
 <section class="oe_container">
     <div class="oe_row oe_spaced">
         <h2 class="oe_slogan" style="color:#0e1513;">facturaT+ VERI*FACTU para Odoo</h2>
-        <h3 class="oe_slogan" style="color:#007a6a;">Tus facturas de Odoo, registradas en VERI*FACTU a trav&eacute;s de facturaT+</h3>
+        <h3 class="oe_slogan" style="color:#007a6a;">Tus facturas de Odoo, registradas en VERI*FACTU a trav&#233;s de facturaT+</h3>
         <p style="font-size:16px; max-width:820px; margin:0 auto;">
-            Este m&oacute;dulo conecta la facturaci&oacute;n de Odoo con <a href="https://seredon.com/productos/facturat">facturaT+</a>,
-            el servicio en la nube de SEREDON para VERI*FACTU. Al validar una factura de cliente, Odoo la env&iacute;a a
-            facturaT+, que genera el registro de facturaci&oacute;n, la huella encadenada y el c&oacute;digo QR, y la remite a la AEAT.
-            El m&oacute;dulo no instala facturaT+ en tu servidor: solo se conecta a su API.
+            Este m&#243;dulo conecta la facturaci&#243;n de Odoo con <a href="https://seredon.com/productos/facturat">facturaT+</a>,
+            el servicio en la nube de SEREDON para VERI*FACTU. Al validar una factura de cliente, Odoo la env&#237;a a
+            facturaT+, que genera el registro de facturaci&#243;n, la huella encadenada y el c&#243;digo QR, y la remite a la AEAT.
+            El m&#243;dulo no instala facturaT+ en tu servidor: solo se conecta a su API.
         </p>
     </div>
 </section>
 
 <section class="oe_container" style="padding-top:16px;">
     <div class="oe_row">
-        <h3 style="color:#0e1513;">Qu&eacute; hace</h3>
+        <h3 style="color:#0e1513;">Qu&#233; hace</h3>
         <ul style="font-size:15px; line-height:1.6;">
-            <li>Env&iacute;a a facturaT+ cada factura y rectificativa de cliente al validarla, o con un bot&oacute;n si lo prefieres.</li>
-            <li>El env&iacute;o no bloquea la validaci&oacute;n: si facturaT+ no responde, la factura queda pendiente y una tarea programada la reintenta con esperas crecientes.</li>
+            <li>Env&#237;a a facturaT+ cada factura y rectificativa de cliente al validarla, o con un bot&#243;n si lo prefieres.</li>
+            <li>El env&#237;o no bloquea la validaci&#243;n: si facturaT+ no responde, la factura queda pendiente y una tarea programada la reintenta con esperas crecientes.</li>
             <li>Guarda en la factura el estado, el identificador de facturaT+, la huella, el CSV de la AEAT y el QR.</li>
-            <li>Imprime en el PDF el &laquo;QR tributario&raquo; y la leyenda VERI*FACTU que devuelve facturaT+.</li>
+            <li>Imprime en el PDF el &#171;QR tributario&#187; y la leyenda VERI*FACTU que devuelve facturaT+.</li>
             <li>Desglosa por tipo de IVA y recargo de equivalencia, con la cuota ajustada a los apuntes de impuesto de Odoo. Las retenciones de IRPF no se declaran, como pide VERI*FACTU.</li>
-            <li>Facturas completas (F1), simplificadas sin NIF del cliente (F2) y rectificativas por diferencias (R1 a R4; R5 para las de simplificadas). El tipo se puede fijar a mano en cada factura, y el tipo de identificaci&oacute;n de los clientes extranjeros, en su ficha.</li>
-            <li>Anulaci&oacute;n del registro VERI*FACTU de una factura emitida por error, con confirmaci&oacute;n.</li>
+            <li>Facturas completas (F1), simplificadas sin NIF del cliente (F2) y rectificativas por diferencias (R1 a R4; R5 para las de simplificadas). El tipo se puede fijar a mano en cada factura, y el tipo de identificaci&#243;n de los clientes extranjeros, en su ficha.</li>
+            <li>Anulaci&#243;n del registro VERI*FACTU de una factura emitida por error, con confirmaci&#243;n.</li>
             <li>Multiempresa: cada empresa usa su propia clave de API. La clave solo la ven los administradores y nunca se escribe en los registros.</li>
-            <li>Historial t&eacute;cnico de cada llamada en la propia factura y mensajes en el chatter.</li>
+            <li>Historial t&#233;cnico de cada llamada en la propia factura y mensajes en el chatter.</li>
         </ul>
     </div>
 </section>
 
 <section class="oe_container" style="padding-top:16px;">
     <div class="oe_row">
-        <h3 style="color:#0e1513;">C&oacute;mo se configura</h3>
+        <h3 style="color:#0e1513;">C&#243;mo se configura</h3>
         <ol style="font-size:15px; line-height:1.6;">
-            <li>En facturaT+, entra en <b>Mi cuenta &gt; Conexi&oacute;n con tu programa (API)</b> y crea una clave con un nombre, por ejemplo &laquo;Odoo producci&oacute;n&raquo;. Se muestra una sola vez.</li>
-            <li>En Odoo, ve a <b>Ajustes &gt; Contabilidad &gt; facturaT+ (VERI*FACTU)</b>, pega la clave y pulsa <b>Probar conexi&oacute;n</b>.</li>
-            <li>Valida una factura de cliente. En unos segundos ver&aacute;s su estado en la pesta&ntilde;a <b>facturaT+</b>.</li>
+            <li>En facturaT+, entra en <b>Mi cuenta &gt; Conexi&#243;n con tu programa (API)</b> y crea una clave con un nombre, por ejemplo &#171;Odoo producci&#243;n&#187;. Se muestra una sola vez.</li>
+            <li>En Odoo, ve a <b>Ajustes &gt; Contabilidad &gt; facturaT+ (VERI*FACTU)</b>, pega la clave y pulsa <b>Probar conexi&#243;n</b>.</li>
+            <li>Valida una factura de cliente. En unos segundos ver&#225;s su estado en la pesta&#241;a <b>facturaT+</b>.</li>
         </ol>
         <p style="text-align:center;"><img src="captura-facturat-claves.png" alt="Claves de API en facturaT+" style="max-width:100%; border:1px solid #dfe3e1; border-radius:6px;"/></p>
         <p style="text-align:center;"><img src="captura-ajustes.png" alt="Ajustes de facturaT+ en Odoo" style="max-width:100%; border:1px solid #dfe3e1; border-radius:6px;"/></p>
-        <p style="text-align:center;"><img src="captura-factura.png" alt="Pesta&ntilde;a facturaT+ en la factura" style="max-width:100%; border:1px solid #dfe3e1; border-radius:6px;"/></p>
+        <p style="text-align:center;"><img src="captura-factura.png" alt="Pesta&#241;a facturaT+ en la factura" style="max-width:100%; border:1px solid #dfe3e1; border-radius:6px;"/></p>
         <p style="text-align:center;"><img src="captura-listado.png" alt="Estado de facturaT+ en el listado de facturas" style="max-width:100%; border:1px solid #dfe3e1; border-radius:6px;"/></p>
         <p style="text-align:center;"><img src="captura-pdf.png" alt="Factura en PDF con el QR tributario" style="max-width:420px; border:1px solid #dfe3e1;"/></p>
-        <p style="font-size:13px; color:#5b6663; text-align:center;">Capturas de Odoo 17 Community con facturaT+ en modo de pruebas (las facturas no se env&iacute;an a la AEAT).</p>
+        <p style="font-size:13px; color:#5b6663; text-align:center;">Capturas de Odoo 17 Community con facturaT+ en modo de pruebas (las facturas no se env&#237;an a la AEAT).</p>
     </div>
 </section>
 
 <section class="oe_container" style="padding-top:16px;">
     <div class="oe_row">
-        <h3 style="color:#0e1513;">Requisitos y l&iacute;mites</h3>
+        <h3 style="color:#0e1513;">Requisitos y l&#237;mites</h3>
         <ul style="font-size:15px; line-height:1.6;">
-            <li>Necesitas una cuenta de facturaT+ con acceso a la API. La prueba gratuita la incluye; para usarla de verdad, la API est&aacute; en los planes Esencial y Profesional. Planes y precios en <a href="https://seredon.com/productos/facturat">seredon.com/productos/facturat</a>.</li>
+            <li>Necesitas una cuenta de facturaT+ con acceso a la API. La prueba gratuita la incluye; para usarla de verdad, la API est&#225; en los planes Esencial y Profesional. Planes y precios en <a href="https://seredon.com/productos/facturat">seredon.com/productos/facturat</a>.</li>
             <li>Odoo 17.0 y 18.0, Community y Enterprise. La empresa debe llevar la contabilidad en euros.</li>
-            <li>No actives a la vez otro sistema que registre las mismas facturas en la AEAT: el Veri*Factu propio de Odoo (<code>l10n_es_edi_verifactu</code>), el m&oacute;dulo de VERI*FACTU de OCA u otros, SII o TicketBAI. Si alguno est&aacute; instalado, el m&oacute;dulo no env&iacute;a hasta que un administrador confirme que no se usa para esa empresa; si el Veri*Factu de Odoo est&aacute; activado en la empresa, no env&iacute;a nunca.</li>
-            <li>Cada l&iacute;nea admite un solo IVA (m&aacute;s, si procede, el recargo de equivalencia). Los tratamientos de exentas, no sujetas e inversi&oacute;n del sujeto pasivo se eligen en cada impuesto.</li>
-            <li>Los tiques del Punto de Venta que no se facturan no pasan por este m&oacute;dulo.</li>
+            <li>No actives a la vez otro sistema que registre las mismas facturas en la AEAT: el Veri*Factu propio de Odoo (<code>l10n_es_edi_verifactu</code>), el m&#243;dulo de VERI*FACTU de OCA u otros, SII o TicketBAI. Si alguno est&#225; instalado, el m&#243;dulo no env&#237;a hasta que un administrador confirme que no se usa para esa empresa; si el Veri*Factu de Odoo est&#225; activado en la empresa, no env&#237;a nunca.</li>
+            <li>Cada l&#237;nea admite un solo IVA (m&#225;s, si procede, el recargo de equivalencia). Los tratamientos de exentas, no sujetas e inversi&#243;n del sujeto pasivo se eligen en cada impuesto.</li>
+            <li>Los tiques del Punto de Venta que no se facturan no pasan por este m&#243;dulo.</li>
             <li>Solo se puede anular el registro de una factura cuando la AEAT ya conoce su alta.</li>
-            <li>Hoy, la fecha de obligatoriedad de VERI*FACTU es el 6 de octubre de 2028, seg&uacute;n el Real Decreto-ley 43/2026, pendiente de convalidaci&oacute;n por el Congreso.</li>
+            <li>Hoy, la fecha de obligatoriedad de VERI*FACTU es el 6 de octubre de 2028, seg&#250;n el Real Decreto-ley 43/2026, pendiente de convalidaci&#243;n por el Congreso.</li>
         </ul>
-        <p style="font-size:15px;">SEREDON firma la declaraci&oacute;n responsable de facturaT+ como productor del sistema inform&aacute;tico de facturaci&oacute;n, y puedes descargarla desde el propio servicio.</p>
-        <p style="font-size:15px;">Soporte: <a href="mailto:contacto@seredon.com">contacto@seredon.com</a> &middot; <a href="https://seredon.com">seredon.com</a></p>
+        <p style="font-size:15px;">SEREDON firma la declaraci&#243;n responsable de facturaT+ como productor del sistema inform&#225;tico de facturaci&#243;n, y puedes descargarla desde el propio servicio.</p>
+        <p style="font-size:15px;">Soporte: <a href="mailto:contacto@seredon.com">contacto@seredon.com</a> &#183; <a href="https://seredon.com">seredon.com</a></p>
     </div>
 </section>
 
@@ -76,7 +74,7 @@
         <ul style="font-size:15px; line-height:1.6;">
             <li>Automatic or manual sending; posting never waits for the service. Failed calls are retried by a scheduled action with growing delays.</li>
             <li>Status, facturaT+ ID, fingerprint, AEAT CSV and QR stored on the invoice; QR code and VERI*FACTU legend printed on the PDF.</li>
-            <li>Breakdown by VAT rate and equivalence surcharge, matching Odoo's tax journal items. Full (F1), simplified (F2) and corrective (R1&ndash;R5) invoices. Cancellation records for invoices issued by mistake.</li>
+            <li>Breakdown by VAT rate and equivalence surcharge, matching Odoo's tax journal items. Full (F1), simplified (F2) and corrective (R1&#8211;R5) invoices. Cancellation records for invoices issued by mistake.</li>
             <li>Multi-company, one API key per company, visible to administrators only and never written to logs.</li>
             <li>Requires a facturaT+ account with API access (included in the free trial; Esencial and Profesional plans). Odoo 17.0 and 18.0, companies with EUR books.</li>
             <li>Do not enable another system that registers the same invoices with the AEAT (Odoo's own <code>l10n_es_edi_verifactu</code>, OCA VERI*FACTU, SII or TicketBAI). The module refuses to send while one is active.</li>
