@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_form_facturat" model="ir.ui.view">
+        <field name="name">account.move.form.facturat</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <field name="facturat_applies" invisible="1"/>
+                <button name="action_facturat_send" type="object" string="Send to facturaT+"
+                        groups="account.group_account_invoice"
+                        invisible="not facturat_applies or state != 'posted' or facturat_remote_id or facturat_state == 'pending'"/>
+                <button name="action_facturat_send" type="object" string="Retry facturaT+"
+                        groups="account.group_account_invoice"
+                        invisible="not facturat_applies or state != 'posted' or facturat_state not in ('pending', 'error')"/>
+            </xpath>
+            <xpath expr="//div[hasclass('oe_title')]" position="inside">
+                <div class="mt-1" invisible="not facturat_state">
+                    <span class="text-muted me-1">facturaT+</span>
+                    <field name="facturat_state" widget="badge" nolabel="1"
+                           decoration-success="facturat_state == 'accepted'"
+                           decoration-info="facturat_state == 'sent'"
+                           decoration-warning="facturat_state == 'pending'"
+                           decoration-danger="facturat_state == 'error'"
+                           decoration-muted="facturat_state == 'cancelled'"/>
+                </div>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page id="facturat_page" string="facturaT+" name="facturat" invisible="not facturat_applies and not facturat_state">
+                    <div class="alert alert-danger" role="alert" invisible="facturat_state != 'error'">
+                        <field name="facturat_last_error" readonly="1"/>
+                    </div>
+                    <div class="alert alert-info" role="alert" invisible="facturat_state != 'pending' or not facturat_last_error">
+                        <field name="facturat_last_error" readonly="1"/>
+                    </div>
+                    <div class="alert alert-warning" role="status" invisible="facturat_aeat_mode != 'dry_run' or facturat_state in ('cancelled', 'error')">
+                        facturaT+ is in test mode for this company: the invoice has its VERI*FACTU record and QR, but it is not sent to the AEAT.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="facturat_state"/>
+                            <field name="facturat_type" readonly="facturat_remote_id" placeholder="Automatic"/>
+                            <field name="facturat_aeat_mode" invisible="not facturat_aeat_mode"/>
+                            <field name="facturat_remote_id" invisible="not facturat_remote_id"/>
+                            <field name="facturat_sent_date"/>
+                            <field name="facturat_next_try" invisible="facturat_state != 'pending'"/>
+                            <field name="facturat_csv" invisible="not facturat_csv"/>
+                            <field name="facturat_hash" invisible="not facturat_hash"/>
+                            <field name="facturat_legend" invisible="not facturat_legend"/>
+                        </group>
+                        <group>
+                            <field name="facturat_qr_image" widget="image" nolabel="1" colspan="2" invisible="not facturat_qr_url" options="{'size': [160, 160]}"/>
+                            <field name="facturat_qr_url" widget="url" invisible="not facturat_qr_url"/>
+                        </group>
+                    </group>
+                    <div class="d-flex gap-2 mb-3">
+                        <button name="action_facturat_refresh" type="object" string="Refresh status" class="btn-secondary"
+                                groups="account.group_account_invoice"
+                                invisible="not facturat_remote_id or facturat_state in ('cancelled',)"/>
+                        <button name="action_facturat_cancel_wizard" type="object" string="Cancel VERI*FACTU record" class="btn-secondary"
+                                groups="account.group_account_manager"
+                                invisible="not facturat_remote_id or facturat_state == 'cancelled'"/>
+                    </div>
+                    <field name="facturat_log_html" readonly="1" nolabel="1"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_out_invoice_tree_facturat" model="ir.ui.view">
+        <field name="name">account.move.list.facturat</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_out_invoice_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='currency_id']" position="before">
+                <field name="facturat_state" optional="show" widget="badge"
+                       decoration-success="facturat_state == 'accepted'"
+                       decoration-info="facturat_state == 'sent'"
+                       decoration-warning="facturat_state == 'pending'"
+                       decoration-danger="facturat_state == 'error'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_account_invoice_filter_facturat" model="ir.ui.view">
+        <field name="name">account.move.search.facturat</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='posted']" position="after">
+                <separator/>
+                <filter name="facturat_error" string="facturaT+ errors" domain="[('facturat_state', '=', 'error')]"/>
+                <filter name="facturat_pending" string="facturaT+ pending" domain="[('facturat_state', 'in', ('pending', 'sent'))]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
