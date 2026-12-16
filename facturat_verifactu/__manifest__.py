@@ -3,7 +3,7 @@
 {
     "name": "facturaT+ VERI*FACTU",
     "summary": "Send customer invoices to facturaT+, the SEREDON cloud service for VERI*FACTU (Spain)",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "category": "Accounting/Localizations",
     "author": "SEREDON",
     "website": "https://seredon.com",
